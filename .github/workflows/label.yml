@@ -24,3 +24,5 @@ jobs:
         id: label-when-approved-by-anyone
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          label: 'approve'
+          comment: 'PR approved by anyone and no changes requested.'
