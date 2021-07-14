@@ -96,7 +96,7 @@ Now you should be attached in docker environment.
 You can download Doris source by release package or by git clone in image.
 
 (If you already downloaded the source in your local host and map it to the image in Step2, you can skip this step.)
-
+  
 ```
 $ wget https://dist.apache.org/repos/dist/dev/incubator/doris/xxx.tar.gz
 or
